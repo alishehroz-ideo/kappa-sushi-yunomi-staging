@@ -1,0 +1,8 @@
+html,body{background:#302019}#game{background:#fff8e6;color:#41261b}#game:before{background:linear-gradient(170deg,#e8262d,#ba0e1d);box-shadow:inset 0 -1cqw #eeb65b}
+#game>header{color:#fffdf1;text-shadow:0 .5cqw #881117}header .clock-icon{color:inherit}header #mute-toggle{background:#fff8e8;border:0;border-radius:50%;box-shadow:0 .6cqw #94111e}
+#mug,header .lives img{scale:1}#mug{filter:drop-shadow(0 .5cqw .5cqw #70330788)}.shop-bay{border:none}#game #instruction{color:#41261b;text-shadow:none;top:69.3%;height:9.6%}#message{color:#bd1220;font-weight:900;font-size:4.1cqw}#hint{font-size:3.1cqw;color:#392819}#route{background:#523125;border:0;border-radius:2cqw;box-shadow:none;color:#ffefce;padding-bottom:1.8cqw}#route-distance:before{display:none}#route-distance{padding:0;max-width:21%;color:#ffd666}#route>div{background:#f8dab4;border:0}#route-mug{background:#ee2133;border:1px solid white}footer{position:absolute;inset:86% 5% .5%;display:flex;justify-content:space-between;align-items:center;pointer-events:none}footer img{height:96%;width:21%;object-fit:contain}footer .logo{width:45%;height:auto}
+#result:not(.all-perfect){background:#fff9e9;color:#41261b;border:4px solid #d69d43}#result:not(.all-perfect) :is(#result-score,#result-title,#best,#result-breakdown){color:#b6151e;text-shadow:none}.pair img{height:min(12dvh,20vw)}#result .primary{background:#cd1622;color:white;border-radius:2em;border:0}#loading{background:#fff8e6;color:#b3111a}#arrow{filter:drop-shadow(0 2px 2px #6c371b)}
+
+#game #shop-strip>div.shop-bay{border:0;background-size:calc(100% + 1px) 100%}
+/* Match the visible mug bounds while keeping the gameplay anchor fixed. */ 
+#mug{transform-origin:center bottom;scale:.79407407 .78459687}
